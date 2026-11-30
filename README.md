@@ -1,2 +1,2 @@
-# ArdreamX
-GitHub Pages tanıtım sitesi.
+# orhunck32.github.io
+orhunck32.github.io
