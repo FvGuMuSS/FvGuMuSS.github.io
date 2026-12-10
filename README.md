@@ -1,2 +1,4 @@
-# orhunck32.github.io
-orhunck32.github.io
+# FvGuMuS Cinematic V1.0
+GitHub Pages: ZIP içindeki dosyaları deponun köküne yükleyin. index.html, style.css, app.js, config.js ve medya dosyaları aynı dizinde olmalı. Commit sonrası Pages dağıtımını bekleyin.
+
+Sponsor: config.js içinde sponsor.enabled, name, logo, url, description alanlarını düzenleyin. Logo dosyasını köke yükleyin. Varsayılan olarak sponsor yoktur. YouTube gömme için youtubeVideoId alanına gömülmesine izin verilen video veya canlı yayın kimliğini girin. Boşsa kanal bağlantısı kullanılır. Kick oynatıcı platformun erişim ve gömme koşullarına bağlıdır; doğrudan kanal bağlantısı da vardır. Otomatik canlı durum veya izleyici sayısı gösterilmez. Efektler gerçek oyun modelleri değil, parallax, canvas parçacıkları ve CSS 3D kartlarıdır. Knight Online yazı amblemi özgün tipografik yer tutucudur, resmî logo değildir. Mevcut paketten alınan medya dosyalarının kullanım haklarını kontrol edin.
