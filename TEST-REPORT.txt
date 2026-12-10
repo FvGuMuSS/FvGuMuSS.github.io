@@ -1,0 +1,4 @@
+Chromium: 1920x1080, 390x844, 768x1024 — başarılı.
+Test yöntemi: tarayıcıda HTML, CSS, JS ve yerel görseller birleştirilerek set_content ile çalıştırıldı. Dosya ve HTTP navigasyonu ortam politikası nedeniyle engellendi. Ayrı dosya referanslarının varlığı ayrıca kontrol edildi.
+Görseller, yatay taşma, dahili hedefler, galeri aç/kapat, efekt düğmesi, mini oynatıcı aç/kapat, rehber açılır alanı ve JavaScript çalışma hataları kontrol edildi.
+Node JS sözdizimi kontrolü başarılı. Dış platformlar ve canlı akış test edilmedi.
