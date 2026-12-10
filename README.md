@@ -1,6 +1,5 @@
-Tüm dosyaları GitHub Pages kök dizinine yükleyin. YouTube oynatıcı kanal kimliğine bağlıdır; açıldığında canlı yayın gömme adresini yükler. YouTube canlı yayın yoksa veya gömme engelliyse hata gösterebilir; doğrudan kanal bağlantısı mevcuttur. Otomatik canlı yayın algılama yoktur.
-Royal Player Elite: Kick sağ, YouTube sol; platform renkli yeni mini oynatıcılar. Canlı yayın erişimi platforma bağlıdır.
-
-Premium menü: Yayınlar, Videolar, Klipler, İş Birliği. Form mailto ile e-posta uygulamasını açar.
-
-Royal sponsorship: İş Birliği Teklifi Ver opens existing email form. No automatic email delivery.
+# Royal Premium V8
+Upload all files and assets to GitHub Pages root. Keep V7 backup.
+SEO: sitemap.xml can be submitted in Search Console after ownership verification.
+Form: create and verify a Formspree form with your private recipient, then put its public https://formspree.io/f/... endpoint in streamer-data.json. Until configured, form explicitly reports unavailable. No email address is published.
+Data: streamer-data.json accepts verified stats, schedule, videos (id/title), live boolean, liveUrl and updatedAt ISO timestamp. Live status expires after 10 minutes. Automatic provider collection requires a separate authenticated backend or scheduled integration; no API credentials should be committed. Analytics and Search Console require account setup. No invented counts.
