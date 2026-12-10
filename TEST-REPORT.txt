@@ -1,2 +1,1 @@
-HTML: YouTube formu kaldırıldı, kanal kimliği ve gömme adresi eklendi. Canlı yayın ve tarayıcı görünümü doğrulanmadı.
-FINAL: CSS contrast and responsive hero alignment updated. JS syntax checked; live browser rendering not tested.
+Battle FX: vector canvas effects, existing 1672x941 background retained. No character rig or native 2K artwork. JavaScript syntax and archive checked; browser visual test not performed.
