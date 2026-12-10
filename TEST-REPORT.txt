@@ -1,1 +1,3 @@
 ZIP and JS syntax checked. Copy handler removed with its HTML controls. Browser and live email client not tested.
+
+V3: modal fade, stable scrollbar, focus without scroll. Chromium test blocked by environment; JavaScript syntax checked.
