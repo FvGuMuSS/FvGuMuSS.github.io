@@ -1,1 +1,1 @@
-Battle FX: vector canvas effects, existing 1672x941 background retained. No character rig or native 2K artwork. JavaScript syntax and archive checked; browser visual test not performed.
+ZIP integrity and Node syntax checks passed. Browser navigation blocked by environment; runtime not verified.
