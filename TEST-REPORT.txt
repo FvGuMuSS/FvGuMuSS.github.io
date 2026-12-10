@@ -1,1 +1,1 @@
-Node syntax checks passed. ZIP integrity passed. Chromium navigation blocked by administrator; visual and interaction tests not completed. External playback, form delivery, provider data and production deployment not tested.
+V5: ZIP integrity and JavaScript syntax checked. YouTube playback and API events require live browser testing. Standby does not assert verified offline status.
