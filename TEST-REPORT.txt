@@ -1,2 +1,1 @@
-HTML: YouTube formu kaldırıldı, kanal kimliği ve gömme adresi eklendi. Canlı yayın ve tarayıcı görünümü doğrulanmadı.
-FINAL: CSS contrast and responsive hero alignment updated. JS syntax checked; live browser rendering not tested.
+ZIP and JS syntax checked. Copy handler removed with its HTML controls. Browser and live email client not tested.
