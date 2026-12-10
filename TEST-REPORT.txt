@@ -1,1 +1,2 @@
-Compact final: platform artwork restored, transparent link targets; test results below.
+HTML: YouTube formu kaldırıldı, kanal kimliği ve gömme adresi eklendi. Canlı yayın ve tarayıcı görünümü doğrulanmadı.
+FINAL: CSS contrast and responsive hero alignment updated. JS syntax checked; live browser rendering not tested.

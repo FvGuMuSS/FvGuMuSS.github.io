@@ -1,1 +1,2 @@
-Royal Compact: ZIP içeriğinin tamamını GitHub Pages kök dizinine yükleyin. Galeri, rehber, uzun profil ve tekrar eden banner kaldırıldı. Kick oynatıcı manuel açılır; otomatik canlı algılama yoktur.
+Tüm dosyaları GitHub Pages kök dizinine yükleyin. YouTube oynatıcı kanal kimliğine bağlıdır; açıldığında canlı yayın gömme adresini yükler. YouTube canlı yayın yoksa veya gömme engelliyse hata gösterebilir; doğrudan kanal bağlantısı mevcuttur. Otomatik canlı yayın algılama yoktur.
+Royal Player Elite: Kick sağ, YouTube sol; platform renkli yeni mini oynatıcılar. Canlı yayın erişimi platforma bağlıdır.
